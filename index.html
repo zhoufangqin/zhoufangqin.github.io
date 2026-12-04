@@ -60,15 +60,32 @@ section{border-top:1px solid var(--rule)}
 section .wrap{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:16px 56px}
 h2{font-size:clamp(28px,3.2vw,38px);line-height:1.1;font-weight:600;margin:0;text-wrap:balance}
 .col{max-width:760px}
-.themes{display:grid;gap:30px}
 .axes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px;padding:20px 24px;background:var(--pale);border-radius:6px;margin-bottom:40px}
 .axes h3{font-size:19px;margin:0 0 8px;font-weight:600}
 .axes ul{margin:0;padding:0;list-style:none}.axes li{padding:5px 0;border-top:1px solid var(--rule)}
-.sub{font-size:16px;font-weight:600;color:var(--mute);margin:0 0 18px;font-style:italic}
-:root.zh .sub{font-style:normal}
-.themes h3,.item h3{font-size:21px;line-height:1.3;margin:0 0 6px;font-weight:600}
-.themes p{margin:0}
-.themes .now{color:var(--mute);font-style:italic}
+.line h3,.item h3{font-size:21px;line-height:1.3;margin:0 0 6px;font-weight:600}
+.lines{display:grid;gap:36px}
+.line{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:16px 32px;align-items:start}
+.line p{margin:0 0 8px}
+.line .q{font-size:20px;line-height:1.4;font-style:italic;color:var(--link);margin:2px 0 10px}
+:root.zh .line .q{font-style:normal}
+.rel{font-size:16px;color:var(--mute)}
+.rel a,.rel .tagw{margin-right:14px;white-space:nowrap}
+.rel .tagw{color:var(--ink)}
+.il{width:100%;height:auto;background:var(--pale);border-radius:6px;display:block}
+.il .ax{stroke:var(--mute);stroke-width:1;fill:none;opacity:.6}
+.il .cA{stroke:var(--link);stroke-width:2.5;fill:none}
+.il .cB{stroke:#d9a62b;stroke-width:2.5;fill:none}
+.il .bandA{fill:var(--link);opacity:.14}.il .bandB{fill:#d9a62b;opacity:.18}
+.il .ptA{fill:var(--link)}.il .ptB{fill:#d9a62b}
+.il .link{stroke:var(--mute);stroke-width:1.2;stroke-dasharray:3 3;fill:none}
+.il .lay{fill:var(--bg);stroke:var(--link);stroke-width:1.2}
+.il .lay.top{fill:light-dark(#d7e9d2,#1d3a29)}
+.il .px{fill:#d9a62b;stroke:#b07f12;stroke-width:1}
+.il .cyc{stroke:var(--link);stroke-width:2;fill:none}.il .arh{fill:var(--link)}
+.il .node{fill:#d9a62b}
+.il .tools{fill:none;stroke:var(--mute);stroke-width:1.2}
+.il .lbl{fill:var(--ink);font:13px Spectral,"Noto Serif SC",serif;text-anchor:middle}
 .yr{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 20px;padding:14px 0;border-bottom:1px solid var(--rule)}
 .yr:last-child{border-bottom:0}
 .yr>b{font-size:26px;font-weight:600;line-height:1.3;color:var(--mute);font-variant-numeric:oldstyle-nums}
@@ -89,7 +106,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 footer a{color:var(--on)}
 
 @media(max-width:820px){section .wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:700px){.axes{grid-template-columns:minmax(0,1fr)}.top{grid-template-columns:minmax(0,1fr)}.photo{width:min(200px,55vw)}}
+@media(max-width:700px){.line{grid-template-columns:minmax(0,1fr)}.il{max-width:320px}.axes{grid-template-columns:minmax(0,1fr)}.top{grid-template-columns:minmax(0,1fr)}.photo{width:min(200px,55vw)}}
 @media(max-width:600px){nav .links{display:none}.item{grid-template-columns:minmax(0,1fr)}.yr{grid-template-columns:minmax(0,1fr)}.yr>b{font-size:22px}}
 </style>
 </head>
@@ -158,21 +175,60 @@ footer a{color:var(--on)}
     </ul>
    </div>
   </div>
-  <h3 class="sub"><span class="en">Research lines</span><span class="zh">研究主线</span></h3>
-  <div class="themes">
-   <div>
-    <h3><span class="en">Agentic AI for biology</span><span class="zh">面向生物学的智能体人工智能</span></h3>
-    <p><span class="en">Self-learning, multimodal agents that reason across biological datasets and orchestrate bioinformatics tools, starting with single-cell and single-nucleus RNA sequencing. With KeyGene, I study how such agents should choose, evaluate and keep improving their own workflows.</span><span class="zh">开发具备自主学习能力的多模态智能体，跨生物数据集进行推理并编排生物信息学工具，首个应用场景为单细胞与单核 RNA 测序分析。与 KeyGene 合作，研究智能体如何选择、评估并持续改进自身的分析流程。</span></p>
-    <p class="now"><span class="en">Current work, ADAPT project</span><span class="zh">当前工作，ADAPT 项目</span></p>
-   </div>
-   <div>
-    <h3><span class="en">Hyperspectral vision for plant science</span><span class="zh">面向植物科学的高光谱视觉</span></h3>
-    <p><span class="en">Vision transformers and architecture search for hyperspectral images (HyLITE, HyTAS), and data-efficient prediction of photosynthetic traits from hyperspectral and RGB-D data: transfer learning, measurement calibration, and how many plants a model really needs.</span><span class="zh">面向高光谱图像的视觉 Transformer 与架构搜索（HyLITE、HyTAS），以及基于高光谱与 RGB-D 数据的光合性状数据高效预测：迁移学习、测量校准，以及模型究竟需要多少株植物。</span></p>
-   </div>
-   <div>
-    <h3><span class="en">Reliable multi-task and probabilistic learning</span><span class="zh">可靠的多任务与概率学习</span></h3>
-    <p><span class="en">Diagnostics for when joint modelling pays off: residual-dependence tests and covariance modelling for multi-target Gaussian processes, and the conditions under which task-affinity scores can be trusted to guide multi-task learning.</span><span class="zh">研究联合建模何时真正有效：多目标高斯过程的残差依赖性诊断与协方差建模，以及任务亲和度指标在何种条件下能够可靠地指导多任务学习决策。</span></p>
-   </div>
+  <div class="lines">
+   <article class="line">
+    <svg class="il" viewBox="0 0 240 160" role="img" aria-label="Two correlated Gaussian-process curves sharing information">
+     <path class="ax" d="M14,148 H228 M14,148 V14"/>
+     <path class="bandA" d="M20,58 C60,28 90,28 120,48 C150,68 180,78 220,43 L220,67 C180,102 150,92 120,72 C90,52 60,52 20,82 Z"/>
+     <path class="bandB" d="M20,110 C60,85 90,85 120,102 C150,118 180,125 220,98 L220,118 C180,145 150,138 120,122 C90,105 60,105 20,130 Z"/>
+     <path class="cA" d="M20,70 C60,40 90,40 120,60 C150,80 180,90 220,55"/>
+     <path class="cB" d="M20,120 C60,95 90,95 120,112 C150,128 180,135 220,108"/>
+     <path class="link" d="M60,62 V94 M150,86 V112"/>
+     <g class="ptA"><circle cx="40" cy="60" r="3.5"/><circle cx="78" cy="46" r="3.5"/><circle cx="104" cy="52" r="3.5"/></g>
+     <g class="ptB"><circle cx="160" cy="124" r="3.5"/><circle cx="196" cy="124" r="3.5"/></g>
+    </svg>
+    <div>
+     <h3><span class="en">Reliable machine learning</span><span class="zh">可靠机器学习</span></h3>
+     <p class="q"><span class="en">When does sharing information actually improve learning?</span><span class="zh">信息共享何时真正能够改善学习？</span></p>
+     <p><span class="en">Multi-task learning, transferability, representation selection, Gaussian processes and joint uncertainty.</span><span class="zh">多任务学习、可迁移性、表征选择、高斯过程与联合不确定性。</span></p>
+     <p class="rel"><span class="en">Related work:</span><span class="zh">相关工作：</span> <a href="https://arxiv.org/abs/2609.30085">Residual-ICM</a> <a href="https://tai-eval.github.io/papers/">Task-Affinity Evaluation</a></p>
+    </div>
+   </article>
+   <article class="line">
+    <svg class="il" viewBox="0 0 240 160" role="img" aria-label="A hyperspectral image cube with one pixel's spectrum">
+     <path class="lay" d="M30,108 L110,108 L140,83 L60,83 Z"/><path class="lay" d="M30,100 L110,100 L140,75 L60,75 Z"/><path class="lay" d="M30,92 L110,92 L140,67 L60,67 Z"/><path class="lay" d="M30,84 L110,84 L140,59 L60,59 Z"/><path class="lay" d="M30,76 L110,76 L140,51 L60,51 Z"/><path class="lay" d="M30,68 L110,68 L140,43 L60,43 Z"/><path class="lay top" d="M30,60 L110,60 L140,35 L60,35 Z"/>
+     <path class="px" d="M82,46 L92,46 L96,42 L86,42 Z"/>
+     <path class="link" d="M94,44 Q130,20 158,40"/>
+     <path class="ax" d="M160,132 H232 M160,132 V40"/>
+     <path class="cA" d="M162,120 C170,118 172,108 178,110 C184,112 188,122 194,120 C200,118 202,70 208,62 C212,56 220,58 230,58"/>
+    </svg>
+    <div>
+     <h3><span class="en">Vision and multimodal learning</span><span class="zh">视觉与多模态学习</span></h3>
+     <p class="q"><span class="en">How can we extract reliable information from complex sensory measurements?</span><span class="zh">如何从复杂的传感测量中提取可靠信息？</span></p>
+     <p><span class="en">Vision transformers, hyperspectral imaging, neural architecture search, multimodal fusion and data-efficient regression.</span><span class="zh">视觉 Transformer、高光谱成像、神经架构搜索、多模态融合与数据高效回归。</span></p>
+     <p class="rel"><span class="en">Related work:</span><span class="zh">相关工作：</span> <a href="https://proceedings.bmvc2023.org/22/">HyLITE</a> <a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4703_ECCV_2024_paper.php">HyTAS</a> <a href="https://doi.org/10.2139/ssrn.7289610"><span class="en">Plant trait prediction</span><span class="zh">植物性状预测</span></a></p>
+    </div>
+   </article>
+   <article class="line">
+    <svg class="il" viewBox="0 0 240 160" role="img" aria-label="An agent loop: plan, act, evaluate, adapt">
+     <defs><marker id="ar" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 Z" class="arh"/></marker></defs>
+     <path class="cyc" marker-end="url(#ar)" d="M131.9,35.6 A46,46 0 0 1 164.4,68.1"/>
+     <path class="cyc" marker-end="url(#ar)" d="M164.4,91.9 A46,46 0 0 1 131.9,124.4"/>
+     <path class="cyc" marker-end="url(#ar)" d="M108.1,124.4 A46,46 0 0 1 75.6,91.9"/>
+     <path class="cyc" marker-end="url(#ar)" d="M75.6,68.1 A46,46 0 0 1 108.1,35.6"/>
+     <g class="node"><circle cx="120" cy="34" r="7"/><circle cx="166" cy="80" r="7"/><circle cx="120" cy="126" r="7"/><circle cx="74" cy="80" r="7"/></g>
+     <g class="tools"><rect x="99" y="72" width="12" height="12" rx="2"/><rect x="114" y="72" width="12" height="12" rx="2"/><rect x="129" y="72" width="12" height="12" rx="2"/></g>
+     <g class="lbl en"><text x="120" y="20">plan</text><text x="178" y="85" text-anchor="start">act</text><text x="120" y="151">evaluate</text><text x="62" y="85" text-anchor="end">adapt</text></g>
+     <g class="lbl zh"><text x="120" y="20">规划</text><text x="178" y="85" text-anchor="start">执行</text><text x="120" y="151">评估</text><text x="62" y="85" text-anchor="end">改进</text></g>
+    </svg>
+    <div>
+     <h3><span class="en">Adaptive AI agents</span><span class="zh">自适应人工智能智能体</span></h3>
+     <p class="q"><span class="en">How can AI systems learn to improve their own decisions and workflows?</span><span class="zh">人工智能系统如何学会改进自身的决策与工作流程？</span></p>
+     <p><span class="en">Self-adapting agents, continual learning, autonomous tool orchestration and scientific AI.</span><span class="zh">自适应智能体、持续学习、自主工具编排与科学人工智能。</span></p>
+     <p class="rel"><span class="en">Current research:</span><span class="zh">当前研究：</span> <span class="tagw"><span class="en">ADAPT project, with KeyGene</span><span class="zh">ADAPT 项目（与 KeyGene 合作）</span></span> <span class="tagw"><span class="en">AI for biological discovery</span><span class="zh">面向生物发现的人工智能</span></span></p>
+    </div>
+   </article>
+  </div>
   </div>
   </div>
  </div>
