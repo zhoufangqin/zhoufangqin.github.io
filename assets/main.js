@@ -9,11 +9,10 @@ const setLang = l => {
   root.lang = l === 'zh' ? 'zh-CN' : 'en';
   document.title = l === 'zh' ? '周芳琴 Fangqin Zhou' : 'Fangqin Zhou';
   btns.forEach(b => b.setAttribute('aria-pressed', b.dataset.set === l));
-  try { localStorage.setItem('lang', l); } catch (e) {}
 };
 btns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
+// English by default; ?lang=zh opens the Chinese version
 let start = 'en';
-try { start = localStorage.getItem('lang') || ((navigator.language || '').toLowerCase().startsWith('zh') ? 'zh' : 'en'); } catch (e) {}
 const q = new URLSearchParams(location.search).get('lang');
 if (q === 'zh' || q === 'en') start = q;
 setLang(start);
