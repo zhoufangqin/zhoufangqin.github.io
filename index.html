@@ -62,8 +62,7 @@
     <li><a href="https://scholar.google.com/citations?user=HlYR89sAAAAJ&amp;hl=en">Google Scholar</a></li>
     <li><a href="https://github.com/zhoufangqin">GitHub</a></li>
     <li><a href="https://orcid.org/0000-0001-9005-232X">ORCID</a></li>
-    <li><a href="cv.pdf" lang="en">CV (English)</a></li>
-    <li><a href="cv_zh.pdf" lang="zh-CN">中文简历</a></li>
+    <li><a class="en" href="cv.pdf">CV</a><a class="zh" href="cv_zh.pdf">简历</a></li>
     <li><a href="mailto:f.zhou@tue.nl"><span class="en">Email</span><span class="zh">邮箱</span></a> <span>f.zhou@tue.nl</span></li>
    </ul>
   </div>
@@ -79,32 +78,16 @@
     <li><time>2026</time><span><span class="en">Started as a postdoctoral researcher at TU/e on the ADAPT project, in collaboration with KeyGene.</span><span class="zh">入职埃因霍温理工大学，担任博士后研究员，参与与 KeyGene 合作的 ADAPT 项目。</span></span></li>
     <li><time>2026</time><span><span class="en"><i>Residual Correlation as a Diagnostic for Joint-Uncertainty Gains from GP Coregionalisation</i> accepted at ACML 2026.</span><span class="zh">论文 <i>Residual Correlation as a Diagnostic for Joint-Uncertainty Gains from GP Coregionalisation</i> 被 ACML 2026 接收。</span></span></li>
     <li><time>2026</time><span><span class="en"><i>Beyond Correlation</i> presented as a poster at the NeurIPS Workshop on Task-Affinity Evaluation.</span><span class="zh">论文 <i>Beyond Correlation</i> 在 NeurIPS 任务亲和度评估研讨会上以海报形式展示。</span></span></li>
-    <li><time>2026</time><span><span class="en">Preprint <i>How many plants are needed?</i> released on SSRN.</span><span class="zh">预印本 <i>How many plants are needed?</i> 发布于 SSRN。</span></span></li>
    </ul>
-  </div>
- </div>
-</section>
-
-<section class="band pale" id="vision">
- <div class="wrap">
-  <h2><span class="en">Research vision</span><span class="zh">研究愿景</span></h2>
-  <div class="col vision">
-   <p class="goal"><span class="en">My long-term research goal is to develop reliable and adaptive AI systems that can learn effectively from limited data, make informed decisions under uncertainty, and continuously improve through experience.</span><span class="zh">我的长期研究目标是构建可靠且具备自适应能力的人工智能系统，使其能够从有限数据中有效学习，在不确定性下做出合理决策，并通过经验持续改进。</span></p>
-   <p><span class="en">I am particularly interested in three fundamental questions:</span><span class="zh">我尤其关注三个基础性问题：</span></p>
-   <ul class="qs">
-    <li><b><span class="en">When should AI systems share knowledge?</span><span class="zh">人工智能系统何时应当共享知识？</span></b> <span class="en">Understanding when relationships across tasks, representations and modalities lead to beneficial transfer rather than redundancy or interference.</span><span class="zh">理解任务、表征与模态之间的关联在何种情况下带来有益的迁移，而非冗余或干扰。</span></li>
-    <li><b><span class="en">How can we make learning and decision-making more reliable?</span><span class="zh">如何让学习与决策更加可靠？</span></b> <span class="en">Developing principled diagnostics, uncertainty-aware models and evaluation frameworks that connect measurable properties to downstream utility.</span><span class="zh">发展有理论依据的诊断方法、不确定性感知模型与评估框架，将可测量的性质与下游效用联系起来。</span></li>
-    <li><b><span class="en">How can AI systems adapt autonomously?</span><span class="zh">人工智能系统如何自主适应？</span></b> <span class="en">Designing agents that learn from experience, select appropriate tools and continuously improve their strategies across tasks and environments.</span><span class="zh">设计能够从经验中学习、选择合适工具，并在不同任务与环境中持续改进策略的智能体。</span></li>
-   </ul>
-   <p><span class="en">I explore these questions through computer vision, probabilistic machine learning, multimodal learning and AI for scientific discovery.</span><span class="zh">我通过计算机视觉、概率机器学习、多模态学习以及面向科学发现的人工智能来探索这些问题。</span></p>
   </div>
  </div>
 </section>
 
 <section class="band" id="research">
  <div class="wrap">
-  <h2><span class="en">Research directions</span><span class="zh">研究方向</span></h2>
+  <h2><span class="en">Research</span><span class="zh">研究</span></h2>
   <div class="col">
+  <p class="goal"><span class="en">My long-term goal is to develop reliable and adaptive AI systems that learn effectively from limited data, make informed decisions under uncertainty, and keep improving through experience. I pursue it along three directions.</span><span class="zh">我的长期目标是构建可靠且具备自适应能力的人工智能系统，使其能够从有限数据中有效学习，在不确定性下做出合理决策，并通过经验持续改进。我沿着以下三个方向开展研究。</span></p>
   <div class="lines">
    <article class="line">
     <svg class="il" viewBox="0 0 240 160" role="img" aria-label="Two correlated Gaussian-process curves sharing information">
@@ -119,8 +102,9 @@
     </svg>
     <div>
      <h3><span class="en">Reliable machine learning</span><span class="zh">可靠机器学习</span></h3>
-     <p class="q"><span class="en">When does sharing information actually improve learning?</span><span class="zh">信息共享何时真正能够改善学习？</span></p>
-     <p><span class="en">Multi-task learning, transferability, representation selection, Gaussian processes and joint uncertainty.</span><span class="zh">多任务学习、可迁移性、表征选择、高斯过程与联合不确定性。</span></p>
+     <p class="q"><span class="en">When should AI systems share knowledge?</span><span class="zh">人工智能系统何时应当共享知识？</span></p>
+     <p><span class="en">Understanding when relationships across tasks, representations and modalities lead to beneficial transfer rather than redundancy or interference, through principled diagnostics, uncertainty-aware models and evaluation that connects measurable properties to downstream utility.</span><span class="zh">理解任务、表征与模态之间的关联在何种情况下带来有益的迁移，而非冗余或干扰；为此发展有理论依据的诊断方法、不确定性感知模型，以及将可测量性质与下游效用联系起来的评估框架。</span></p>
+     <p class="kw"><span class="en">Multi-task learning, transferability, representation selection, Gaussian processes and joint uncertainty.</span><span class="zh">多任务学习、可迁移性、表征选择、高斯过程与联合不确定性。</span></p>
      <p class="rel"><span class="en">Related work:</span><span class="zh">相关工作：</span> <a href="https://arxiv.org/abs/2609.30085">Residual-ICM</a> <a href="https://tai-eval.github.io/papers/">Task-Affinity Evaluation</a></p>
     </div>
    </article>
@@ -135,7 +119,8 @@
     <div>
      <h3><span class="en">Vision and multimodal learning</span><span class="zh">视觉与多模态学习</span></h3>
      <p class="q"><span class="en">How can we extract reliable information from complex sensory measurements?</span><span class="zh">如何从复杂的传感测量中提取可靠信息？</span></p>
-     <p><span class="en">Vision transformers, hyperspectral imaging, neural architecture search, multimodal fusion and data-efficient regression.</span><span class="zh">视觉 Transformer、高光谱成像、神经架构搜索、多模态融合与数据高效回归。</span></p>
+     <p><span class="en">Turning high-dimensional imaging data, such as hyperspectral and RGB-D measurements, into reliable predictions, even when labelled data are scarce.</span><span class="zh">将高光谱、RGB-D 等高维成像数据转化为可靠的预测，即使在标注数据稀缺的情况下亦然。</span></p>
+     <p class="kw"><span class="en">Vision transformers, hyperspectral imaging, neural architecture search, multimodal fusion and data-efficient regression.</span><span class="zh">视觉 Transformer、高光谱成像、神经架构搜索、多模态融合与数据高效回归。</span></p>
      <p class="rel"><span class="en">Related work:</span><span class="zh">相关工作：</span> <a href="https://proceedings.bmvc2023.org/22/">HyLITE</a> <a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4703_ECCV_2024_paper.php">HyTAS</a> <a href="https://doi.org/10.2139/ssrn.7289610"><span class="en">Plant trait prediction</span><span class="zh">植物性状预测</span></a></p>
     </div>
    </article>
@@ -153,8 +138,9 @@
     </svg>
     <div>
      <h3><span class="en">Adaptive AI agents</span><span class="zh">自适应人工智能智能体</span></h3>
-     <p class="q"><span class="en">How can AI systems learn to improve their own decisions and workflows?</span><span class="zh">人工智能系统如何学会改进自身的决策与工作流程？</span></p>
-     <p><span class="en">Self-adapting agents, continual learning, autonomous tool orchestration and scientific AI.</span><span class="zh">自适应智能体、持续学习、自主工具编排与科学人工智能。</span></p>
+     <p class="q"><span class="en">How can AI systems adapt autonomously?</span><span class="zh">人工智能系统如何自主适应？</span></p>
+     <p><span class="en">Designing agents that learn from experience, select appropriate tools and continuously improve their strategies across tasks and environments.</span><span class="zh">设计能够从经验中学习、选择合适工具，并在不同任务与环境中持续改进策略的智能体。</span></p>
+     <p class="kw"><span class="en">Self-adapting agents, continual learning, autonomous tool orchestration and scientific AI.</span><span class="zh">自适应智能体、持续学习、自主工具编排与科学人工智能。</span></p>
      <p class="rel"><span class="en">Current research:</span><span class="zh">当前研究：</span> <span class="tagw"><span class="en">ADAPT project, with KeyGene</span><span class="zh">ADAPT 项目（与 KeyGene 合作）</span></span> <span class="tagw"><span class="en">AI for biological discovery</span><span class="zh">面向生物发现的人工智能</span></span></p>
     </div>
    </article>
