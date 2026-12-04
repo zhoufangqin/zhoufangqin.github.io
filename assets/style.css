@@ -95,9 +95,10 @@ h2{font-size:clamp(28px,3.2vw,38px);line-height:1.1;font-weight:600;margin:0;tex
 .item:last-child{border-bottom:0}
 .when{color:var(--mute);font-size:16px;white-space:nowrap;padding-top:2px;font-variant-numeric:oldstyle-nums}
 .item .org{color:var(--mute);margin:0 0 6px}
-.item ul{margin:6px 0 0;padding-left:1.1em}.item li{margin:4px 0}
+.item p{margin:0}.item .org{margin:0 0 4px}
+#career .col>p{margin:6px 0 0}
+#career .more{color:var(--mute);margin-top:18px}
 .pale{background:var(--pale)}
-dl{margin:0;display:grid;gap:18px}dt{font-weight:600}dd{margin:2px 0 0}
 footer{background:var(--leaf2);color:var(--onm);font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 footer a{color:var(--on)}
