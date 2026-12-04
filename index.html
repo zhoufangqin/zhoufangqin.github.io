@@ -4,137 +4,46 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fangqin Zhou</title>
-<meta name="description" content="Fangqin Zhou: machine learning researcher at TU/e working on hyperspectral plant modelling, reliable learning and agentic AI for biology.">
+<meta name="description" content="Fangqin Zhou is a postdoctoral researcher at Eindhoven University of Technology working on reliable learning, multimodal and hyperspectral vision, and adaptive AI agents for scientific discovery.">
+<meta name="author" content="Fangqin Zhou">
+<link rel="canonical" href="https://zhoufangqin.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Fangqin Zhou, Postdoctoral Researcher at TU/e">
+<meta property="og:description" content="Reliable learning, adaptive intelligence and scientific discovery. Research, publications and CV.">
+<meta property="og:url" content="https://zhoufangqin.github.io/">
+<meta property="og:image" content="https://zhoufangqin.github.io/photo.jpg">
+<meta property="og:image:width" content="640">
+<meta property="og:image:height" content="800">
+<meta property="og:image:alt" content="Portrait of Fangqin Zhou">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="profile:first_name" content="Fangqin">
+<meta property="profile:last_name" content="Zhou">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
-<style>
-/* VOICE: calm, precise, a scientist's page; few hues, fine detail, air.
-   IDEA: a clean academic page on a chlorophyll-green header.
-   COLOUR and TYPE: chlorophyll green field, white page, one sharp sunlight yellow; Spectral (named for the subject) + Noto Serif SC.
-   LAYOUT: green hero band with portrait beside name and profile; then a single reading column with hanging years and dates. */
-:root{color-scheme:light dark;
- --bg:light-dark(#ffffff,#0d1611);--ink:light-dark(#13221a,#e3ebe5);--mute:light-dark(#566a5d,#9db1a4);
- --rule:light-dark(#dce5de,#24342a);--pale:light-dark(#edf4e8,#132119);--link:light-dark(#1c6a44,#9ed4ae);
- --leaf:#123f2b;--leaf2:#0d3022;--sun:#f2c94c;--on:#eaf3ec;--onm:#a9c6b3}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Spectral,"Noto Serif SC",Georgia,serif;overflow-x:clip}
-:root.zh body{font-family:Spectral,"Noto Serif SC","Songti SC",serif;line-height:1.8}
-:root.zh .en,:root:not(.zh) .zh{display:none}
-a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}
-a:hover{text-decoration-thickness:2px}
-:focus-visible{outline:2px solid var(--sun);outline-offset:3px;border-radius:2px}
-.wrap{max-width:1180px;margin:0 auto}
-.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
-
-/* top bar */
-nav{position:sticky;top:0;z-index:5;background:var(--leaf2);color:var(--on)}
-nav .wrap{display:flex;align-items:center;gap:8px 22px;padding:8px max(5vw,16px);flex-wrap:wrap}
-nav .me{font-weight:700;color:var(--on);text-decoration:none;margin-right:auto;white-space:nowrap}
-nav .links{display:flex;gap:4px 18px;flex-wrap:wrap}
-nav .links a{color:var(--onm);text-decoration:none;font-size:15px;padding:10px 0}
-nav .links a:hover{color:var(--on)}
-.lang{display:flex;border:1px solid #3c6b52;border-radius:999px;overflow:hidden}
-.lang button{font:600 14px/1 Spectral,"Noto Serif SC",serif;background:none;color:var(--onm);border:0;min-height:36px;min-width:52px;padding:0 12px;cursor:pointer}
-.lang button[aria-pressed=true]{background:var(--sun);color:var(--leaf2)}
-
-/* hero */
-.hero{background:var(--leaf);color:var(--on);padding-bottom:clamp(32px,4vw,56px)}
-.hero h1 .zh{letter-spacing:.08em}
-.hero h1{font-weight:600;font-size:clamp(38px,5vw,60px);line-height:1.05;letter-spacing:-.01em;margin:0 0 8px;text-wrap:balance}
-.top{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:28px clamp(32px,5vw,64px);align-items:center;padding-top:clamp(8px,2vw,24px)}
-.photo{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:6px;box-shadow:0 0 0 1px #2c5a42,0 18px 40px -20px #000}
-.role{font-size:clamp(19px,2.2vw,24px);color:var(--onm);margin:0;font-style:italic}
-:root.zh .role{font-style:normal}
-.intro{margin-top:clamp(20px,2.5vw,32px)}
-.tag{margin:18px 0 0;font-size:clamp(21px,2.3vw,28px);line-height:1.3;color:var(--sun);font-weight:600}
-.intro p{margin:0 0 20px;font-size:clamp(17px,1.6vw,19px);max-width:62ch}
-.contact{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:16px}
-.contact a{color:var(--on)}
-.contact span{color:var(--onm)}
-
-/* sections */
-section{border-top:1px solid var(--rule)}
-section .wrap{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:16px 56px}
-h2{font-size:clamp(28px,3.2vw,38px);line-height:1.1;font-weight:600;margin:0;text-wrap:balance}
-.col{max-width:760px}
-.line h3,.item h3{font-size:21px;line-height:1.3;margin:0 0 6px;font-weight:600}
-.vision p{margin:0 0 14px}
-.vision .goal{font-size:clamp(20px,2vw,23px);line-height:1.5;margin-bottom:22px}
-.qs{list-style:none;margin:0 0 18px;padding:0}
-.qs li{padding:14px 0 14px 18px;border-left:3px solid #d9a62b;margin:0 0 12px}
-.qs b{display:block;font-size:19px;color:var(--link);margin-bottom:4px}
-#research{border-top:0}
-.about p{margin:0 0 16px;max-width:66ch}
-.path{list-style:none;display:flex;margin:22px 0 26px;padding:0;counter-reset:none}
-.path li{flex:1 1 0;position:relative;padding:22px 8px 0 0;font-size:15px;line-height:1.35;color:var(--ink)}
-.path li::before{content:"";position:absolute;top:5px;left:0;width:11px;height:11px;border-radius:50%;background:#d9a62b;z-index:1}
-.path li::after{content:"";position:absolute;top:10px;left:0;right:0;height:1px;background:var(--link);opacity:.5}
-.path li:last-child::before{background:var(--link)}
-.path li:last-child::after{display:none}
-.lines{display:grid;gap:36px}
-.line{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:16px 32px;align-items:start}
-.line p{margin:0 0 8px}
-.line .q{font-size:20px;line-height:1.4;font-style:italic;color:var(--link);margin:2px 0 10px}
-:root.zh .line .q{font-style:normal}
-.rel{font-size:16px;color:var(--mute)}
-.rel a,.rel .tagw{margin-right:14px;white-space:nowrap}
-.rel .tagw{color:var(--ink)}
-.il{width:100%;height:auto;background:var(--pale);border-radius:6px;display:block}
-.il .ax{stroke:var(--mute);stroke-width:1;fill:none;opacity:.6}
-.il .cA{stroke:var(--link);stroke-width:2.5;fill:none}
-.il .cB{stroke:#d9a62b;stroke-width:2.5;fill:none}
-.il .bandA{fill:var(--link);opacity:.14}.il .bandB{fill:#d9a62b;opacity:.18}
-.il .ptA{fill:var(--link)}.il .ptB{fill:#d9a62b}
-.il .link{stroke:var(--mute);stroke-width:1.2;stroke-dasharray:3 3;fill:none}
-.il .lay{fill:var(--bg);stroke:var(--link);stroke-width:1.2}
-.il .lay.top{fill:light-dark(#d7e9d2,#1d3a29)}
-.il .px{fill:#d9a62b;stroke:#b07f12;stroke-width:1}
-.il .cyc{stroke:var(--link);stroke-width:2;fill:none}.il .arh{fill:var(--link)}
-.il .node{fill:#d9a62b}
-.il .tools{fill:none;stroke:var(--mute);stroke-width:1.2}
-.il .lbl{fill:var(--ink);font:13px Spectral,"Noto Serif SC",serif;text-anchor:middle}
-.yr{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 20px;padding:14px 0;border-bottom:1px solid var(--rule)}
-.yr:last-child{border-bottom:0}
-.yr>b{font-size:26px;font-weight:600;line-height:1.3;color:var(--mute);font-variant-numeric:oldstyle-nums}
-.pub{margin:0 0 16px}.pub:last-child{margin:0}
-.pub .t{font-weight:600;font-size:18px;line-height:1.4;display:block}
-.pub .a,.pub .v{color:var(--mute);font-size:16px}
-.pub .a u{text-decoration:none;color:var(--ink);font-weight:600}
-.pub .v i{color:var(--ink)}
-.item{display:grid;grid-template-columns:130px minmax(0,1fr);gap:0 24px;padding:16px 0;border-bottom:1px solid var(--rule)}
-.item:last-child{border-bottom:0}
-.when{color:var(--mute);font-size:16px;white-space:nowrap;padding-top:2px;font-variant-numeric:oldstyle-nums}
-.item .org{color:var(--mute);margin:0 0 6px}
-.item ul{margin:6px 0 0;padding-left:1.1em}.item li{margin:4px 0}
-.pale{background:var(--pale)}
-dl{margin:0;display:grid;gap:18px}dt{font-weight:600}dd{margin:2px 0 0}
-footer{background:var(--leaf2);color:var(--onm);font-size:15px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
-footer a{color:var(--on)}
-
-@media(max-width:820px){section .wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:700px){.path{flex-direction:column;gap:0}.path li{padding:0 0 14px 24px}.path li::before{top:6px}.path li::after{top:12px;bottom:-6px;left:5px;right:auto;width:1px;height:auto}.line{grid-template-columns:minmax(0,1fr)}.il{max-width:320px}.top{grid-template-columns:minmax(0,1fr)}.photo{width:min(200px,55vw)}}
-@media(max-width:600px){nav .links{display:none}.item{grid-template-columns:minmax(0,1fr)}.yr{grid-template-columns:minmax(0,1fr)}.yr>b{font-size:22px}}
-</style>
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;if(localStorage.getItem('lang')==='zh'||/[?&]lang=zh/.test(location.search))document.documentElement.classList.add('zh')}catch(e){}</script>
 </head>
 <body>
-<nav aria-label="Main">
+<nav aria-label="Main" id="nav">
  <div class="wrap">
-  <a class="me" href="#top"><span class="en">Fangqin Zhou</span><span class="zh">周芳琴 Fangqin Zhou</span></a>
-  <div class="links">
-   <a href="#vision"><span class="en">Vision</span><span class="zh">愿景</span></a>
-   <a href="#research"><span class="en">Research</span><span class="zh">研究方向</span></a>
+  <a class="me" href="#top"><span class="en">Fangqin Zhou</span><span class="zh">周芳琴<span class="full"> Fangqin Zhou</span></span></a>
+  <div class="links" id="links">
+   <a href="#research"><span class="en">Research</span><span class="zh">研究</span></a>
+   <a href="#publications"><span class="en">Papers</span><span class="zh">论文</span></a>
+   <a href="#career"><span class="en">Career</span><span class="zh">经历</span></a>
    <a href="#about"><span class="en">About</span><span class="zh">关于我</span></a>
-   <a href="#publications"><span class="en">Publications</span><span class="zh">论文</span></a>
-   <a href="#experience"><span class="en">Experience</span><span class="zh">经历</span></a>
-   <a href="#education"><span class="en">Education</span><span class="zh">教育</span></a>
+   <a class="en" href="cv.pdf">CV</a><a class="zh" href="cv_zh.pdf">简历</a>
   </div>
-  <div class="lang" role="group" aria-label="Language">
-   <button type="button" data-set="en" aria-pressed="true">EN</button>
-   <button type="button" data-set="zh" aria-pressed="false">中文</button>
+  <div class="ctl">
+   <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-set="en" aria-pressed="true">EN</button>
+    <button type="button" data-set="zh" aria-pressed="false">中文</button>
+   </div>
+   <button type="button" class="icon theme" id="theme" aria-label="Switch light or dark theme"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
+   <button type="button" class="icon" id="menu" aria-expanded="false" aria-controls="links" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
  </div>
 </nav>
@@ -153,13 +62,28 @@ footer a{color:var(--on)}
     <li><a href="https://scholar.google.com/citations?user=HlYR89sAAAAJ&amp;hl=en">Google Scholar</a></li>
     <li><a href="https://github.com/zhoufangqin">GitHub</a></li>
     <li><a href="https://orcid.org/0000-0001-9005-232X">ORCID</a></li>
-    <li><a class="en" href="cv.pdf">Curriculum Vitae</a><a class="zh" href="cv_zh.pdf">个人简历</a></li>
-    <li><a href="mailto:f.zhou@tue.nl"><span class="en">Contact</span><span class="zh">联系</span></a> <span>f.zhou@tue.nl</span></li>
+    <li><a href="cv.pdf" lang="en">CV (English)</a></li>
+    <li><a href="cv_zh.pdf" lang="zh-CN">中文简历</a></li>
+    <li><a href="mailto:f.zhou@tue.nl"><span class="en">Email</span><span class="zh">邮箱</span></a> <span>f.zhou@tue.nl</span></li>
    </ul>
   </div>
   </div>
  </div>
 </header>
+
+<section class="band" id="news">
+ <div class="wrap">
+  <h2><span class="en">Latest news</span><span class="zh">最新动态</span></h2>
+  <div class="col">
+   <ul class="news">
+    <li><time>2026</time><span><span class="en">Started as a postdoctoral researcher at TU/e on the ADAPT project, in collaboration with KeyGene.</span><span class="zh">入职埃因霍温理工大学，担任博士后研究员，参与与 KeyGene 合作的 ADAPT 项目。</span></span></li>
+    <li><time>2026</time><span><span class="en"><i>Residual Correlation as a Diagnostic for Joint-Uncertainty Gains from GP Coregionalisation</i> accepted at ACML 2026.</span><span class="zh">论文 <i>Residual Correlation as a Diagnostic for Joint-Uncertainty Gains from GP Coregionalisation</i> 被 ACML 2026 接收。</span></span></li>
+    <li><time>2026</time><span><span class="en"><i>Beyond Correlation</i> presented as a poster at the NeurIPS Workshop on Task-Affinity Evaluation.</span><span class="zh">论文 <i>Beyond Correlation</i> 在 NeurIPS 任务亲和度评估研讨会上以海报形式展示。</span></span></li>
+    <li><time>2026</time><span><span class="en">Preprint <i>How many plants are needed?</i> released on SSRN.</span><span class="zh">预印本 <i>How many plants are needed?</i> 发布于 SSRN。</span></span></li>
+   </ul>
+  </div>
+ </div>
+</section>
 
 <section class="band pale" id="vision">
  <div class="wrap">
@@ -179,7 +103,7 @@ footer a{color:var(--on)}
 
 <section class="band" id="research">
  <div class="wrap">
-  <h2><span class="en">Research focus</span><span class="zh">研究方向</span></h2>
+  <h2><span class="en">Research directions</span><span class="zh">研究方向</span></h2>
   <div class="col">
   <div class="lines">
    <article class="line">
@@ -240,31 +164,71 @@ footer a{color:var(--on)}
  </div>
 </section>
 
-<section class="band" id="about">
- <div class="wrap">
-  <h2><span class="en">A little about me</span><span class="zh">关于我</span></h2>
-  <div class="col about">
-   <p><span class="en">Before entering academic research, I spent several years working in the software industry in China and Japan. This experience shaped my interest in developing AI methods that are not only theoretically sound but also reliable and useful in practice.</span><span class="zh">在进入学术研究之前，我曾在中国和日本的软件行业工作多年。这段经历让我始终关注：人工智能方法不仅要在理论上严谨，更要在实践中可靠、有用。</span></p>
-   <p><span class="en">My research journey has taken me from software engineering to reinforcement learning, computer vision, probabilistic machine learning and, more recently, autonomous AI agents for scientific discovery.</span><span class="zh">我的研究之路从软件工程出发，历经强化学习、计算机视觉、概率机器学习，近来转向面向科学发现的自主人工智能智能体。</span></p>
-   <ol class="path" aria-label="Research journey"><li><span class="en">Software industry, China and Japan</span><span class="zh">软件行业（中国与日本）</span></li><li><span class="en">Reinforcement learning</span><span class="zh">强化学习</span></li><li><span class="en">Computer vision</span><span class="zh">计算机视觉</span></li><li><span class="en">Probabilistic machine learning</span><span class="zh">概率机器学习</span></li><li><span class="en">AI agents for scientific discovery</span><span class="zh">面向科学发现的智能体</span></li></ol>
-   <p><span class="en">Outside research, I enjoy travelling, sports and exploring different cultures.</span><span class="zh">科研之外，我喜欢旅行、运动，以及探索不同的文化。</span></p>
-  </div>
- </div>
-</section>
-
 <section class="band" id="publications">
  <div class="wrap">
-  <h2><span class="en">Publications</span><span class="zh">论文与成果</span></h2>
+  <h2><span class="en">Selected publications</span><span class="zh">代表性论文</span></h2>
   <div class="col">
-   <div id="pubs"></div>
+    <div class="yr"><b>2026</b><div>
+     <article class="pub">
+      <h3 class="t"><a href="https://tai-eval.github.io/papers/">Beyond Correlation: Validity Conditions for Task-Affinity Evaluation</a></h3>
+      <span class="a"><b>F. Zhou</b>, J. Vanschoren</span><br><span class="v"><span class="en"><i>NeurIPS Workshop on Task-Affinity Evaluation</i>, poster</span><span class="zh"><i>NeurIPS TAE 研讨会</i>，海报</span></span>
+      <span class="k"><span class="en">Shows when task-affinity scores can be trusted to guide multi-task learning decisions.</span><span class="zh">研究任务亲和度指标在何种条件下能够可靠地指导多任务学习决策。</span></span>
+      <span class="lk"><a href="https://tai-eval.github.io/papers/"><span class="en">Paper</span><span class="zh">论文</span></a></span>
+     </article>
+     <article class="pub">
+      <h3 class="t"><a href="https://arxiv.org/abs/2609.30085">Residual Correlation as a Diagnostic for Joint-Uncertainty Gains from GP Coregionalisation</a></h3>
+      <span class="a"><b>F. Zhou</b>, J. Vanschoren</span><br><span class="v"><span class="en"><i>ACML 2026</i></span><span class="zh"><i>ACML 2026</i></span></span>
+      <span class="k"><span class="en">Uses residual correlation to predict when coregionalised Gaussian processes improve joint uncertainty.</span><span class="zh">以残差相关性诊断协同区域化高斯过程何时能够改善联合不确定性。</span></span>
+      <span class="lk"><a href="https://arxiv.org/abs/2609.30085"><span class="en">arXiv</span><span class="zh">arXiv</span></a><a href="https://github.com/zhoufangqin/residual-correlation-gp"><span class="en">Code</span><span class="zh">代码</span></a></span>
+     </article>
+     <article class="pub">
+      <h3 class="t"><a href="https://doi.org/10.2139/ssrn.7289610">How many plants are needed? Matching hyperspectral modelling strategies to dataset scale for predicting photosynthetic capacity</a></h3>
+      <span class="a"><b>F. Zhou</b>, J. Vanschoren, H. Momont, G. Yu, S. Vialet-Chabrand, Q. Song, et al.</span><br><span class="v"><span class="en"><i>SSRN preprint</i>, journal manuscript</span><span class="zh"><i>SSRN 预印本</i>，期刊稿件</span></span>
+      <span class="k"><span class="en">Matches hyperspectral modelling strategies to dataset size for predicting photosynthetic capacity.</span><span class="zh">根据数据集规模匹配高光谱建模策略，用于预测光合能力。</span></span>
+      <span class="lk"><a href="https://doi.org/10.2139/ssrn.7289610"><span class="en">SSRN</span><span class="zh">SSRN</span></a></span>
+     </article>
+    </div></div>
+    <div class="yr"><b>2024</b><div>
+     <article class="pub">
+      <h3 class="t"><a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4703_ECCV_2024_paper.php">HyTAS: A Hyperspectral Image Transformer Architecture Search Benchmark and Analysis</a></h3>
+      <span class="a"><b>F. Zhou</b>, M. Kilickaya, J. Vanschoren, R. Piao</span><br><span class="v"><span class="en"><i>ECCV 2024</i></span><span class="zh"><i>ECCV 2024</i></span></span>
+      <span class="k"><span class="en">A benchmark and analysis of transformer architecture search for hyperspectral images.</span><span class="zh">面向高光谱图像的 Transformer 架构搜索基准与分析。</span></span>
+      <span class="lk"><a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4703_ECCV_2024_paper.php"><span class="en">Paper</span><span class="zh">论文</span></a><a href="https://github.com/zhoufangqin/HyTAS"><span class="en">Code</span><span class="zh">代码</span></a></span>
+     </article>
+    </div></div>
+    <div class="yr"><b>2023</b><div>
+     <article class="pub">
+      <h3 class="t"><a href="https://proceedings.bmvc2023.org/22/">Locality-Aware Hyperspectral Classification</a></h3>
+      <span class="a"><b>F. Zhou</b>, M. Kilickaya, J. Vanschoren</span><br><span class="v"><span class="en"><i>BMVC 2023</i></span><span class="zh"><i>BMVC 2023</i></span></span>
+      <span class="k"><span class="en">Introduces HyLITE, a locality-aware vision transformer for hyperspectral image classification.</span><span class="zh">提出局部感知的高光谱视觉 Transformer 模型 HyLITE。</span></span>
+      <span class="lk"><a href="https://proceedings.bmvc2023.org/22/"><span class="en">Paper</span><span class="zh">论文</span></a><a href="https://github.com/zhoufangqin/HyLITE"><span class="en">Code</span><span class="zh">代码</span></a></span>
+     </article>
+    </div></div>
+    <div class="yr"><b>2022</b><div>
+     <article class="pub">
+      <h3 class="t"><a href="https://arxiv.org/abs/2206.06796">Open-Ended Learning Strategies for Learning Complex Locomotion Skills</a></h3>
+      <span class="a"><b>F. Zhou</b>, J. Vanschoren</span><br><span class="v"><span class="en"><i>NeurIPS Meta-Learning Workshop</i></span><span class="zh"><i>NeurIPS 元学习研讨会</i></span></span>
+      <span class="k"><span class="en">Open-ended curricula for teaching agents complex locomotion skills.</span><span class="zh">利用开放式学习策略让智能体掌握复杂运动技能。</span></span>
+      <span class="lk"><a href="https://arxiv.org/abs/2206.06796"><span class="en">arXiv</span><span class="zh">arXiv</span></a></span>
+     </article>
+    </div></div>
+    <div class="yr"><b>2020</b><div>
+     <article class="pub">
+      <h3 class="t">Comparing Dimensionality Reductions for Eye Movement Data</h3>
+      <span class="a">M. Burch, T. Kuipers, C. Qian, <b>F. Zhou</b></span><br><span class="v"><span class="en"><i>VINCI 2020</i></span><span class="zh"><i>VINCI 2020</i></span></span>
+      <span class="k"><span class="en">Compares dimensionality-reduction methods for visualising eye-movement data.</span><span class="zh">比较眼动数据可视化中的多种降维方法。</span></span>
+      
+     </article>
+    </div></div>
   </div>
  </div>
 </section>
 
-<section class="band" id="experience">
+<section class="band" id="career">
  <div class="wrap">
-  <h2><span class="en">Experience</span><span class="zh">工作与科研经历</span></h2>
+  <h2><span class="en">Career and education</span><span class="zh">经历与教育</span></h2>
   <div class="col">
+   <h3 class="sub"><span class="en">Experience</span><span class="zh">工作与科研经历</span></h3>
    <div class="item">
     <div class="when"><span class="en">2026 – now</span><span class="zh">2026年至今</span></div>
     <div>
@@ -296,14 +260,7 @@ footer a{color:var(--on)}
      <ul><li><span class="en">Several years of professional software development and project coordination in an international engineering environment.</span><span class="zh">在国际化工程环境中积累多年专业软件开发与项目协调经验。</span></li></ul>
     </div>
    </div>
-  </div>
- </div>
-</section>
-
-<section class="band" id="education">
- <div class="wrap">
-  <h2><span class="en">Education</span><span class="zh">教育背景</span></h2>
-  <div class="col">
+   <h3 class="sub"><span class="en">Education</span><span class="zh">教育背景</span></h3>
    <div class="item">
     <div class="when"><span class="en">until 2026</span><span class="zh">至2026年</span></div>
     <div><h3><span class="en">PhD research in Computer Science</span><span class="zh">计算机科学博士阶段研究</span></h3>
@@ -319,14 +276,8 @@ footer a{color:var(--on)}
     <div><h3><span class="en">BSc in Computer Science</span><span class="zh">计算机科学学士</span></h3>
      <p class="org"><span class="en">Northwestern Polytechnical University, China</span><span class="zh">西北工业大学，中国</span></p></div>
    </div>
-  </div>
- </div>
-</section>
-
-<section class="band pale" id="more">
- <div class="wrap">
-  <h2><span class="en">Skills and service</span><span class="zh">技能与学术服务</span></h2>
-  <dl class="col">
+   <h3 class="sub"><span class="en">Skills and service</span><span class="zh">技能与学术服务</span></h3>
+   <dl>
    <div><dt><span class="en">Machine learning</span><span class="zh">机器学习</span></dt>
     <dd><span class="en">Deep learning, vision transformers, neural architecture search, transfer and multi-task learning, Gaussian processes, reinforcement learning, uncertainty quantification.</span><span class="zh">深度学习、视觉 Transformer、神经架构搜索、迁移学习、多任务学习、高斯过程、强化学习、不确定性量化。</span></dd></div>
    <div><dt><span class="en">Scientific AI</span><span class="zh">科学人工智能</span></dt>
@@ -337,7 +288,21 @@ footer a{color:var(--on)}
     <dd><span class="en">BMVC, ECCV, ICLR, NeurIPS workshops, IEEE Transactions on Multimedia, Scientific Data.</span><span class="zh">BMVC、ECCV、ICLR、NeurIPS 研讨会、IEEE Transactions on Multimedia 及 Scientific Data。</span></dd></div>
    <div><dt><span class="en">Teaching and mentoring</span><span class="zh">教学与指导</span></dt>
     <dd><span class="en">Teaching assistant for Machine Learning Engineering (MSc, TU/e). Supervised MSc projects in reinforcement learning.</span><span class="zh">TU/e 硕士课程“机器学习工程”教学助理；指导强化学习方向硕士毕业项目。</span></dd></div>
-  </dl>
+   </dl>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="about">
+ <div class="wrap">
+  <h2><span class="en">About and collaboration</span><span class="zh">关于我与合作</span></h2>
+  <div class="col about">
+   <p><span class="en">Before entering academic research, I spent several years working in the software industry in China and Japan. This experience shaped my interest in developing AI methods that are not only theoretically sound but also reliable and useful in practice.</span><span class="zh">在进入学术研究之前，我曾在中国和日本的软件行业工作多年。这段经历让我始终关注：人工智能方法不仅要在理论上严谨，更要在实践中可靠、有用。</span></p>
+   <p><span class="en">My research journey has taken me from software engineering to reinforcement learning, computer vision, probabilistic machine learning and, more recently, autonomous AI agents for scientific discovery.</span><span class="zh">我的研究之路从软件工程出发，历经强化学习、计算机视觉、概率机器学习，近来转向面向科学发现的自主人工智能智能体。</span></p>
+   <ol class="path" aria-label="Research journey"><li><span class="en">Software industry, China and Japan</span><span class="zh">软件行业（中国与日本）</span></li><li><span class="en">Reinforcement learning</span><span class="zh">强化学习</span></li><li><span class="en">Computer vision</span><span class="zh">计算机视觉</span></li><li><span class="en">Probabilistic machine learning</span><span class="zh">概率机器学习</span></li><li><span class="en">AI agents for scientific discovery</span><span class="zh">面向科学发现的智能体</span></li></ol>
+   <p><span class="en">I am happy to talk about collaborations on reliable learning, multimodal learning and AI for scientific discovery. Email me at <a href="mailto:f.zhou@tue.nl">f.zhou@tue.nl</a>.</span><span class="zh">欢迎就可靠学习、多模态学习及面向科学发现的人工智能开展合作交流，请发邮件至 <a href="mailto:f.zhou@tue.nl">f.zhou@tue.nl</a>。</span></p>
+   <p><span class="en">Outside research, I enjoy travelling, sports and exploring different cultures.</span><span class="zh">科研之外，我喜欢旅行、运动，以及探索不同的文化。</span></p>
+  </div>
  </div>
 </section>
 
@@ -345,37 +310,10 @@ footer a{color:var(--on)}
  <div class="wrap">
   <span><span class="en">Fangqin Zhou, Eindhoven University of Technology</span><span class="zh">周芳琴，埃因霍温理工大学</span></span>
   <span><a href="mailto:f.zhou@tue.nl">f.zhou@tue.nl</a></span>
+  <span class="updated"><span class="en">Last updated December 2026</span><span class="zh">最后更新：2026年12月</span></span>
  </div>
 </footer>
 
-<script>
-{
-const pubs=[
- {y:2026,t:"Beyond Correlation: Validity Conditions for Task-Affinity Evaluation",a:"<u>F. Zhou</u>, J. Vanschoren",v:{en:"<i>NeurIPS Workshop on Task-Affinity Evaluation</i>, poster",zh:"<i>NeurIPS TAE 研讨会</i>，海报"},l:[["Paper","https://tai-eval.github.io/papers/"]]},
- {y:2026,t:"Residual Correlation as a Diagnostic for Joint-Uncertainty Gains from GP Coregionalisation",a:"<u>F. Zhou</u>, J. Vanschoren",v:{en:"<i>ACML 2026</i>",zh:"<i>ACML 2026</i>"},l:[["arXiv","https://arxiv.org/abs/2609.30085"]]},
- {y:2026,t:"How many plants are needed? Matching hyperspectral modelling strategies to dataset scale for predicting photosynthetic capacity",a:"<u>F. Zhou</u>, J. Vanschoren, H. Momont, G. Yu, S. Vialet-Chabrand, Q. Song, et al.",v:{en:"<i>SSRN preprint</i>, journal manuscript",zh:"<i>SSRN 预印本</i>，期刊稿件"},l:[["SSRN","https://doi.org/10.2139/ssrn.7289610"]]},
- {y:2024,t:"HyTAS: A Hyperspectral Image Transformer Architecture Search Benchmark and Analysis",a:"<u>F. Zhou</u>, M. Kilickaya, J. Vanschoren, R. Piao",v:{en:"<i>ECCV 2024</i>",zh:"<i>ECCV 2024</i>"},l:[["Paper","https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4703_ECCV_2024_paper.php"]]},
- {y:2023,t:"Locality-Aware Hyperspectral Classification",a:"<u>F. Zhou</u>, M. Kilickaya, J. Vanschoren",v:{en:"<i>BMVC 2023</i>",zh:"<i>BMVC 2023</i>"},l:[["Paper","https://proceedings.bmvc2023.org/22/"]]},
- {y:2022,t:"Open-Ended Learning Strategies for Learning Complex Locomotion Skills",a:"<u>F. Zhou</u>, J. Vanschoren",v:{en:"<i>NeurIPS Meta-Learning Workshop</i>",zh:"<i>NeurIPS 元学习研讨会</i>"},l:[["arXiv","https://arxiv.org/abs/2206.06796"]]},
- {y:2020,t:"Comparing Dimensionality Reductions for Eye Movement Data",a:"M. Burch, T. Kuipers, C. Qian, <u>F. Zhou</u>",v:{en:"<i>VINCI 2020</i>",zh:"<i>VINCI 2020</i>"},l:[]}
-];
-const years=[...new Set(pubs.map(p=>p.y))];
-document.getElementById('pubs').innerHTML=years.map(y=>`<div class="yr"><b>${y}</b><div>${pubs.filter(p=>p.y===y).map(p=>`<p class="pub"><span class="t">${p.l[0]?`<a href="${p.l[0][1]}">${p.t}</a>`:p.t}</span><span class="a">${p.a}</span><br><span class="v"><span class="en">${p.v.en}</span><span class="zh">${p.v.zh}</span></span></p>`).join('')}</div></div>`).join('');
-
-/* language */
-const root=document.documentElement,btns=document.querySelectorAll('.lang button');
-const setLang=l=>{root.classList.toggle('zh',l==='zh');root.lang=l==='zh'?'zh-CN':'en';
- document.title=l==='zh'?'周芳琴 Fangqin Zhou':'Fangqin Zhou';
- btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));
- try{localStorage.setItem('lang',l)}catch(e){}};
-btns.forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.set)));
-
-
-let start='en';
-try{start=localStorage.getItem('lang')||(navigator.language||'').toLowerCase().startsWith('zh')&&'zh'||'en'}catch(e){}
-const q=new URLSearchParams(location.search).get('lang');if(q==='zh'||q==='en')start=q;
-setLang(start);
-}
-</script>
+<script src="assets/main.js"></script>
 </body>
 </html>
